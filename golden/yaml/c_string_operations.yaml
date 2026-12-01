@@ -105,851 +105,851 @@ out_trace: 'CYCLE  PC          STAGE       INSTRUCTION         REGISTER CHANGES
 
   52     0x00000014   EXECUTE     loadb               -
 
-  72     0x00000014   MEMORY      loadb               -
+  53     0x00000014   MEMORY      loadb               -
 
-  73     0x00000014   WRITEBACK   loadb               R2=0x00000053
+  54     0x00000014   WRITEBACK   loadb               R2=0x00000053
 
-  74     0x00000018   FETCH       -                   -
+  55     0x00000018   FETCH       -                   -
 
-  75     0x00000018   DECODE      storeb              -
+  56     0x00000018   DECODE      storeb              -
 
-  76     0x00000018   EXECUTE     storeb              -
+  57     0x00000018   EXECUTE     storeb              -
 
-  86     0x00000018   MEMORY      storeb              -
+  58     0x00000018   MEMORY      storeb              -
 
-  87     0x0000001C   FETCH       -                   -
+  59     0x0000001C   FETCH       -                   -
 
-  88     0x0000001C   DECODE      beq                 -
+  60     0x0000001C   DECODE      beq                 -
 
-  89     0x0000001C   EXECUTE     beq                 -
+  61     0x0000001C   EXECUTE     beq                 -
 
-  90     0x00000020   FETCH       -                   -
+  62     0x00000020   FETCH       -                   -
 
-  91     0x00000020   DECODE      addi                -
+  63     0x00000020   DECODE      addi                -
 
-  92     0x00000020   EXECUTE     addi                -
+  64     0x00000020   EXECUTE     addi                -
 
-  93     0x00000020   WRITEBACK   addi                R1=0x00001002
+  65     0x00000020   WRITEBACK   addi                R1=0x00001002
 
-  94     0x00000024   FETCH       -                   -
+  66     0x00000024   FETCH       -                   -
 
-  95     0x00000024   DECODE      addi                -
+  67     0x00000024   DECODE      addi                -
 
-  96     0x00000024   EXECUTE     addi                -
+  68     0x00000024   EXECUTE     addi                -
 
-  97     0x00000024   WRITEBACK   addi                R3=0x00003002
+  69     0x00000024   WRITEBACK   addi                R3=0x00003002
 
-  98     0x00000028   FETCH       -                   -
+  70     0x00000028   FETCH       -                   -
 
-  99     0x00000028   DECODE      jmp                 -
+  71     0x00000028   DECODE      jmp                 -
 
-  100    0x00000028   EXECUTE     jmp                 -
+  72     0x00000028   EXECUTE     jmp                 -
 
-  101    0x00000014   FETCH       -                   -
+  73     0x00000014   FETCH       -                   -
 
-  102    0x00000014   DECODE      loadb               -
+  74     0x00000014   DECODE      loadb               -
 
-  103    0x00000014   EXECUTE     loadb               -
+  75     0x00000014   EXECUTE     loadb               -
 
-  123    0x00000014   MEMORY      loadb               -
+  76     0x00000014   MEMORY      loadb               -
 
-  124    0x00000014   WRITEBACK   loadb               R2=0x00000041
+  77     0x00000014   WRITEBACK   loadb               R2=0x00000041
 
-  125    0x00000018   FETCH       -                   -
+  78     0x00000018   FETCH       -                   -
 
-  126    0x00000018   DECODE      storeb              -
+  79     0x00000018   DECODE      storeb              -
 
-  127    0x00000018   EXECUTE     storeb              -
+  80     0x00000018   EXECUTE     storeb              -
 
-  137    0x00000018   MEMORY      storeb              -
+  81     0x00000018   MEMORY      storeb              -
 
-  138    0x0000001C   FETCH       -                   -
+  82     0x0000001C   FETCH       -                   -
 
-  139    0x0000001C   DECODE      beq                 -
+  83     0x0000001C   DECODE      beq                 -
 
-  140    0x0000001C   EXECUTE     beq                 -
+  84     0x0000001C   EXECUTE     beq                 -
 
-  141    0x00000020   FETCH       -                   -
+  85     0x00000020   FETCH       -                   -
 
-  142    0x00000020   DECODE      addi                -
+  86     0x00000020   DECODE      addi                -
 
-  143    0x00000020   EXECUTE     addi                -
+  87     0x00000020   EXECUTE     addi                -
 
-  144    0x00000020   WRITEBACK   addi                R1=0x00001003
+  88     0x00000020   WRITEBACK   addi                R1=0x00001003
 
-  145    0x00000024   FETCH       -                   -
+  89     0x00000024   FETCH       -                   -
 
-  146    0x00000024   DECODE      addi                -
+  90     0x00000024   DECODE      addi                -
 
-  147    0x00000024   EXECUTE     addi                -
+  91     0x00000024   EXECUTE     addi                -
 
-  148    0x00000024   WRITEBACK   addi                R3=0x00003003
+  92     0x00000024   WRITEBACK   addi                R3=0x00003003
 
-  149    0x00000028   FETCH       -                   -
+  93     0x00000028   FETCH       -                   -
 
-  150    0x00000028   DECODE      jmp                 -
+  94     0x00000028   DECODE      jmp                 -
 
-  151    0x00000028   EXECUTE     jmp                 -
+  95     0x00000028   EXECUTE     jmp                 -
 
-  152    0x00000014   FETCH       -                   -
+  96     0x00000014   FETCH       -                   -
 
-  153    0x00000014   DECODE      loadb               -
+  97     0x00000014   DECODE      loadb               -
 
-  154    0x00000014   EXECUTE     loadb               -
+  98     0x00000014   EXECUTE     loadb               -
 
-  174    0x00000014   MEMORY      loadb               -
+  99     0x00000014   MEMORY      loadb               -
 
-  175    0x00000014   WRITEBACK   loadb               R2=0x00000034
+  100    0x00000014   WRITEBACK   loadb               R2=0x00000034
 
-  176    0x00000018   FETCH       -                   -
+  101    0x00000018   FETCH       -                   -
 
-  177    0x00000018   DECODE      storeb              -
+  102    0x00000018   DECODE      storeb              -
 
-  178    0x00000018   EXECUTE     storeb              -
+  103    0x00000018   EXECUTE     storeb              -
 
-  188    0x00000018   MEMORY      storeb              -
+  104    0x00000018   MEMORY      storeb              -
 
-  189    0x0000001C   FETCH       -                   -
+  105    0x0000001C   FETCH       -                   -
 
-  190    0x0000001C   DECODE      beq                 -
+  106    0x0000001C   DECODE      beq                 -
 
-  191    0x0000001C   EXECUTE     beq                 -
+  107    0x0000001C   EXECUTE     beq                 -
 
-  192    0x00000020   FETCH       -                   -
+  108    0x00000020   FETCH       -                   -
 
-  193    0x00000020   DECODE      addi                -
+  109    0x00000020   DECODE      addi                -
 
-  194    0x00000020   EXECUTE     addi                -
+  110    0x00000020   EXECUTE     addi                -
 
-  195    0x00000020   WRITEBACK   addi                R1=0x00001004
+  111    0x00000020   WRITEBACK   addi                R1=0x00001004
 
-  196    0x00000024   FETCH       -                   -
+  112    0x00000024   FETCH       -                   -
 
-  197    0x00000024   DECODE      addi                -
+  113    0x00000024   DECODE      addi                -
 
-  198    0x00000024   EXECUTE     addi                -
+  114    0x00000024   EXECUTE     addi                -
 
-  199    0x00000024   WRITEBACK   addi                R3=0x00003004
+  115    0x00000024   WRITEBACK   addi                R3=0x00003004
 
-  200    0x00000028   FETCH       -                   -
+  116    0x00000028   FETCH       -                   -
 
-  201    0x00000028   DECODE      jmp                 -
+  117    0x00000028   DECODE      jmp                 -
 
-  202    0x00000028   EXECUTE     jmp                 -
+  118    0x00000028   EXECUTE     jmp                 -
 
-  203    0x00000014   FETCH       -                   -
+  119    0x00000014   FETCH       -                   -
 
-  204    0x00000014   DECODE      loadb               -
+  120    0x00000014   DECODE      loadb               -
 
-  205    0x00000014   EXECUTE     loadb               -
+  121    0x00000014   EXECUTE     loadb               -
 
-  225    0x00000014   MEMORY      loadb               -
+  122    0x00000014   MEMORY      loadb               -
 
-  226    0x00000014   WRITEBACK   loadb               R2=0x00000020
+  123    0x00000014   WRITEBACK   loadb               R2=0x00000020
 
-  227    0x00000018   FETCH       -                   -
+  124    0x00000018   FETCH       -                   -
 
-  228    0x00000018   DECODE      storeb              -
+  125    0x00000018   DECODE      storeb              -
 
-  229    0x00000018   EXECUTE     storeb              -
+  126    0x00000018   EXECUTE     storeb              -
 
-  239    0x00000018   MEMORY      storeb              -
+  127    0x00000018   MEMORY      storeb              -
 
-  240    0x0000001C   FETCH       -                   -
+  128    0x0000001C   FETCH       -                   -
 
-  241    0x0000001C   DECODE      beq                 -
+  129    0x0000001C   DECODE      beq                 -
 
-  242    0x0000001C   EXECUTE     beq                 -
+  130    0x0000001C   EXECUTE     beq                 -
 
-  243    0x00000020   FETCH       -                   -
+  131    0x00000020   FETCH       -                   -
 
-  244    0x00000020   DECODE      addi                -
+  132    0x00000020   DECODE      addi                -
 
-  245    0x00000020   EXECUTE     addi                -
+  133    0x00000020   EXECUTE     addi                -
 
-  246    0x00000020   WRITEBACK   addi                R1=0x00001005
+  134    0x00000020   WRITEBACK   addi                R1=0x00001005
 
-  247    0x00000024   FETCH       -                   -
+  135    0x00000024   FETCH       -                   -
 
-  248    0x00000024   DECODE      addi                -
+  136    0x00000024   DECODE      addi                -
 
-  249    0x00000024   EXECUTE     addi                -
+  137    0x00000024   EXECUTE     addi                -
 
-  250    0x00000024   WRITEBACK   addi                R3=0x00003005
+  138    0x00000024   WRITEBACK   addi                R3=0x00003005
 
-  251    0x00000028   FETCH       -                   -
+  139    0x00000028   FETCH       -                   -
 
-  252    0x00000028   DECODE      jmp                 -
+  140    0x00000028   DECODE      jmp                 -
 
-  253    0x00000028   EXECUTE     jmp                 -
+  141    0x00000028   EXECUTE     jmp                 -
 
-  254    0x00000014   FETCH       -                   -
+  142    0x00000014   FETCH       -                   -
 
-  255    0x00000014   DECODE      loadb               -
+  143    0x00000014   DECODE      loadb               -
 
-  256    0x00000014   EXECUTE     loadb               -
+  144    0x00000014   EXECUTE     loadb               -
 
-  276    0x00000014   MEMORY      loadb               -
+  145    0x00000014   MEMORY      loadb               -
 
-  277    0x00000014   WRITEBACK   loadb               R2=0x00000074
+  146    0x00000014   WRITEBACK   loadb               R2=0x00000074
 
-  278    0x00000018   FETCH       -                   -
+  147    0x00000018   FETCH       -                   -
 
-  279    0x00000018   DECODE      storeb              -
+  148    0x00000018   DECODE      storeb              -
 
-  280    0x00000018   EXECUTE     storeb              -
+  149    0x00000018   EXECUTE     storeb              -
 
-  290    0x00000018   MEMORY      storeb              -
+  150    0x00000018   MEMORY      storeb              -
 
-  291    0x0000001C   FETCH       -                   -
+  151    0x0000001C   FETCH       -                   -
 
-  292    0x0000001C   DECODE      beq                 -
+  152    0x0000001C   DECODE      beq                 -
 
-  293    0x0000001C   EXECUTE     beq                 -
+  153    0x0000001C   EXECUTE     beq                 -
 
-  294    0x00000020   FETCH       -                   -
+  154    0x00000020   FETCH       -                   -
 
-  295    0x00000020   DECODE      addi                -
+  155    0x00000020   DECODE      addi                -
 
-  296    0x00000020   EXECUTE     addi                -
+  156    0x00000020   EXECUTE     addi                -
 
-  297    0x00000020   WRITEBACK   addi                R1=0x00001006
+  157    0x00000020   WRITEBACK   addi                R1=0x00001006
 
-  298    0x00000024   FETCH       -                   -
+  158    0x00000024   FETCH       -                   -
 
-  299    0x00000024   DECODE      addi                -
+  159    0x00000024   DECODE      addi                -
 
-  300    0x00000024   EXECUTE     addi                -
+  160    0x00000024   EXECUTE     addi                -
 
-  301    0x00000024   WRITEBACK   addi                R3=0x00003006
+  161    0x00000024   WRITEBACK   addi                R3=0x00003006
 
-  302    0x00000028   FETCH       -                   -
+  162    0x00000028   FETCH       -                   -
 
-  303    0x00000028   DECODE      jmp                 -
+  163    0x00000028   DECODE      jmp                 -
 
-  304    0x00000028   EXECUTE     jmp                 -
+  164    0x00000028   EXECUTE     jmp                 -
 
-  305    0x00000014   FETCH       -                   -
+  165    0x00000014   FETCH       -                   -
 
-  306    0x00000014   DECODE      loadb               -
+  166    0x00000014   DECODE      loadb               -
 
-  307    0x00000014   EXECUTE     loadb               -
+  167    0x00000014   EXECUTE     loadb               -
 
-  327    0x00000014   MEMORY      loadb               -
+  168    0x00000014   MEMORY      loadb               -
 
-  328    0x00000014   WRITEBACK   loadb               R2=0x00000065
+  169    0x00000014   WRITEBACK   loadb               R2=0x00000065
 
-  329    0x00000018   FETCH       -                   -
+  170    0x00000018   FETCH       -                   -
 
-  330    0x00000018   DECODE      storeb              -
+  171    0x00000018   DECODE      storeb              -
 
-  331    0x00000018   EXECUTE     storeb              -
+  172    0x00000018   EXECUTE     storeb              -
 
-  341    0x00000018   MEMORY      storeb              -
+  173    0x00000018   MEMORY      storeb              -
 
-  342    0x0000001C   FETCH       -                   -
+  174    0x0000001C   FETCH       -                   -
 
-  343    0x0000001C   DECODE      beq                 -
+  175    0x0000001C   DECODE      beq                 -
 
-  344    0x0000001C   EXECUTE     beq                 -
+  176    0x0000001C   EXECUTE     beq                 -
 
-  345    0x00000020   FETCH       -                   -
+  177    0x00000020   FETCH       -                   -
 
-  346    0x00000020   DECODE      addi                -
+  178    0x00000020   DECODE      addi                -
 
-  347    0x00000020   EXECUTE     addi                -
+  179    0x00000020   EXECUTE     addi                -
 
-  348    0x00000020   WRITEBACK   addi                R1=0x00001007
+  180    0x00000020   WRITEBACK   addi                R1=0x00001007
 
-  349    0x00000024   FETCH       -                   -
+  181    0x00000024   FETCH       -                   -
 
-  350    0x00000024   DECODE      addi                -
+  182    0x00000024   DECODE      addi                -
 
-  351    0x00000024   EXECUTE     addi                -
+  183    0x00000024   EXECUTE     addi                -
 
-  352    0x00000024   WRITEBACK   addi                R3=0x00003007
+  184    0x00000024   WRITEBACK   addi                R3=0x00003007
 
-  353    0x00000028   FETCH       -                   -
+  185    0x00000028   FETCH       -                   -
 
-  354    0x00000028   DECODE      jmp                 -
+  186    0x00000028   DECODE      jmp                 -
 
-  355    0x00000028   EXECUTE     jmp                 -
+  187    0x00000028   EXECUTE     jmp                 -
 
-  356    0x00000014   FETCH       -                   -
+  188    0x00000014   FETCH       -                   -
 
-  357    0x00000014   DECODE      loadb               -
+  189    0x00000014   DECODE      loadb               -
 
-  358    0x00000014   EXECUTE     loadb               -
+  190    0x00000014   EXECUTE     loadb               -
 
-  378    0x00000014   MEMORY      loadb               -
+  191    0x00000014   MEMORY      loadb               -
 
-  379    0x00000014   WRITEBACK   loadb               R2=0x00000073
+  192    0x00000014   WRITEBACK   loadb               R2=0x00000073
 
-  380    0x00000018   FETCH       -                   -
+  193    0x00000018   FETCH       -                   -
 
-  381    0x00000018   DECODE      storeb              -
+  194    0x00000018   DECODE      storeb              -
 
-  382    0x00000018   EXECUTE     storeb              -
+  195    0x00000018   EXECUTE     storeb              -
 
-  392    0x00000018   MEMORY      storeb              -
+  196    0x00000018   MEMORY      storeb              -
 
-  393    0x0000001C   FETCH       -                   -
+  197    0x0000001C   FETCH       -                   -
 
-  394    0x0000001C   DECODE      beq                 -
+  198    0x0000001C   DECODE      beq                 -
 
-  395    0x0000001C   EXECUTE     beq                 -
+  199    0x0000001C   EXECUTE     beq                 -
 
-  396    0x00000020   FETCH       -                   -
+  200    0x00000020   FETCH       -                   -
 
-  397    0x00000020   DECODE      addi                -
+  201    0x00000020   DECODE      addi                -
 
-  398    0x00000020   EXECUTE     addi                -
+  202    0x00000020   EXECUTE     addi                -
 
-  399    0x00000020   WRITEBACK   addi                R1=0x00001008
+  203    0x00000020   WRITEBACK   addi                R1=0x00001008
 
-  400    0x00000024   FETCH       -                   -
+  204    0x00000024   FETCH       -                   -
 
-  401    0x00000024   DECODE      addi                -
+  205    0x00000024   DECODE      addi                -
 
-  402    0x00000024   EXECUTE     addi                -
+  206    0x00000024   EXECUTE     addi                -
 
-  403    0x00000024   WRITEBACK   addi                R3=0x00003008
+  207    0x00000024   WRITEBACK   addi                R3=0x00003008
 
-  404    0x00000028   FETCH       -                   -
+  208    0x00000028   FETCH       -                   -
 
-  405    0x00000028   DECODE      jmp                 -
+  209    0x00000028   DECODE      jmp                 -
 
-  406    0x00000028   EXECUTE     jmp                 -
+  210    0x00000028   EXECUTE     jmp                 -
 
-  407    0x00000014   FETCH       -                   -
+  211    0x00000014   FETCH       -                   -
 
-  408    0x00000014   DECODE      loadb               -
+  212    0x00000014   DECODE      loadb               -
 
-  409    0x00000014   EXECUTE     loadb               -
+  213    0x00000014   EXECUTE     loadb               -
 
-  429    0x00000014   MEMORY      loadb               -
+  214    0x00000014   MEMORY      loadb               -
 
-  430    0x00000014   WRITEBACK   loadb               R2=0x00000074
+  215    0x00000014   WRITEBACK   loadb               R2=0x00000074
 
-  431    0x00000018   FETCH       -                   -
+  216    0x00000018   FETCH       -                   -
 
-  432    0x00000018   DECODE      storeb              -
+  217    0x00000018   DECODE      storeb              -
 
-  433    0x00000018   EXECUTE     storeb              -
+  218    0x00000018   EXECUTE     storeb              -
 
-  443    0x00000018   MEMORY      storeb              -
+  219    0x00000018   MEMORY      storeb              -
 
-  444    0x0000001C   FETCH       -                   -
+  220    0x0000001C   FETCH       -                   -
 
-  445    0x0000001C   DECODE      beq                 -
+  221    0x0000001C   DECODE      beq                 -
 
-  446    0x0000001C   EXECUTE     beq                 -
+  222    0x0000001C   EXECUTE     beq                 -
 
-  447    0x00000020   FETCH       -                   -
+  223    0x00000020   FETCH       -                   -
 
-  448    0x00000020   DECODE      addi                -
+  224    0x00000020   DECODE      addi                -
 
-  449    0x00000020   EXECUTE     addi                -
+  225    0x00000020   EXECUTE     addi                -
 
-  450    0x00000020   WRITEBACK   addi                R1=0x00001009
+  226    0x00000020   WRITEBACK   addi                R1=0x00001009
 
-  451    0x00000024   FETCH       -                   -
+  227    0x00000024   FETCH       -                   -
 
-  452    0x00000024   DECODE      addi                -
+  228    0x00000024   DECODE      addi                -
 
-  453    0x00000024   EXECUTE     addi                -
+  229    0x00000024   EXECUTE     addi                -
 
-  454    0x00000024   WRITEBACK   addi                R3=0x00003009
+  230    0x00000024   WRITEBACK   addi                R3=0x00003009
 
-  455    0x00000028   FETCH       -                   -
+  231    0x00000028   FETCH       -                   -
 
-  456    0x00000028   DECODE      jmp                 -
+  232    0x00000028   DECODE      jmp                 -
 
-  457    0x00000028   EXECUTE     jmp                 -
+  233    0x00000028   EXECUTE     jmp                 -
 
-  458    0x00000014   FETCH       -                   -
+  234    0x00000014   FETCH       -                   -
 
-  459    0x00000014   DECODE      loadb               -
+  235    0x00000014   DECODE      loadb               -
 
-  460    0x00000014   EXECUTE     loadb               -
+  236    0x00000014   EXECUTE     loadb               -
 
-  480    0x00000014   MEMORY      loadb               -
+  237    0x00000014   MEMORY      loadb               -
 
-  481    0x00000014   WRITEBACK   loadb               R2=0x0000000A
+  238    0x00000014   WRITEBACK   loadb               R2=0x0000000A
 
-  482    0x00000018   FETCH       -                   -
+  239    0x00000018   FETCH       -                   -
 
-  483    0x00000018   DECODE      storeb              -
+  240    0x00000018   DECODE      storeb              -
 
-  484    0x00000018   EXECUTE     storeb              -
+  241    0x00000018   EXECUTE     storeb              -
 
-  494    0x00000018   MEMORY      storeb              -
+  242    0x00000018   MEMORY      storeb              -
 
-  495    0x0000001C   FETCH       -                   -
+  243    0x0000001C   FETCH       -                   -
 
-  496    0x0000001C   DECODE      beq                 -
+  244    0x0000001C   DECODE      beq                 -
 
-  497    0x0000001C   EXECUTE     beq                 -
+  245    0x0000001C   EXECUTE     beq                 -
 
-  498    0x00000020   FETCH       -                   -
+  246    0x00000020   FETCH       -                   -
 
-  499    0x00000020   DECODE      addi                -
+  247    0x00000020   DECODE      addi                -
 
-  500    0x00000020   EXECUTE     addi                -
+  248    0x00000020   EXECUTE     addi                -
 
-  501    0x00000020   WRITEBACK   addi                R1=0x0000100A
+  249    0x00000020   WRITEBACK   addi                R1=0x0000100A
 
-  502    0x00000024   FETCH       -                   -
+  250    0x00000024   FETCH       -                   -
 
-  503    0x00000024   DECODE      addi                -
+  251    0x00000024   DECODE      addi                -
 
-  504    0x00000024   EXECUTE     addi                -
+  252    0x00000024   EXECUTE     addi                -
 
-  505    0x00000024   WRITEBACK   addi                R3=0x0000300A
+  253    0x00000024   WRITEBACK   addi                R3=0x0000300A
 
-  506    0x00000028   FETCH       -                   -
+  254    0x00000028   FETCH       -                   -
 
-  507    0x00000028   DECODE      jmp                 -
+  255    0x00000028   DECODE      jmp                 -
 
-  508    0x00000028   EXECUTE     jmp                 -
+  256    0x00000028   EXECUTE     jmp                 -
 
-  509    0x00000014   FETCH       -                   -
+  257    0x00000014   FETCH       -                   -
 
-  510    0x00000014   DECODE      loadb               -
+  258    0x00000014   DECODE      loadb               -
 
-  511    0x00000014   EXECUTE     loadb               -
+  259    0x00000014   EXECUTE     loadb               -
 
-  531    0x00000014   MEMORY      loadb               -
+  260    0x00000014   MEMORY      loadb               -
 
-  532    0x00000014   WRITEBACK   loadb               R2=0x00000000
+  261    0x00000014   WRITEBACK   loadb               R2=0x00000000
 
-  533    0x00000018   FETCH       -                   -
+  262    0x00000018   FETCH       -                   -
 
-  534    0x00000018   DECODE      storeb              -
+  263    0x00000018   DECODE      storeb              -
 
-  535    0x00000018   EXECUTE     storeb              -
+  264    0x00000018   EXECUTE     storeb              -
 
-  545    0x00000018   MEMORY      storeb              -
+  265    0x00000018   MEMORY      storeb              -
 
-  546    0x0000001C   FETCH       -                   -
+  266    0x0000001C   FETCH       -                   -
 
-  547    0x0000001C   DECODE      beq                 -
+  267    0x0000001C   DECODE      beq                 -
 
-  548    0x0000001C   EXECUTE     beq                 -
+  268    0x0000001C   EXECUTE     beq                 -
 
-  549    0x0000002C   FETCH       -                   -
+  269    0x0000002C   FETCH       -                   -
 
-  550    0x0000002C   DECODE      movi                -
+  270    0x0000002C   DECODE      movi                -
 
-  551    0x0000002C   EXECUTE     movi                -
+  271    0x0000002C   EXECUTE     movi                -
 
-  552    0x0000002C   WRITEBACK   movi                R3=0x00003000
+  272    0x0000002C   WRITEBACK   movi                R3=0x00003000
 
-  553    0x00000030   FETCH       -                   -
+  273    0x00000030   FETCH       -                   -
 
-  554    0x00000030   DECODE      loadb               -
+  274    0x00000030   DECODE      loadb               -
 
-  555    0x00000030   EXECUTE     loadb               -
+  275    0x00000030   EXECUTE     loadb               -
 
-  556    0x00000030   MEMORY      loadb               -
+  276    0x00000030   MEMORY      loadb               -
 
-  557    0x00000030   WRITEBACK   loadb               R2=0x00000043
+  277    0x00000030   WRITEBACK   loadb               R2=0x00000043
 
-  558    0x00000034   FETCH       -                   -
+  278    0x00000034   FETCH       -                   -
 
-  559    0x00000034   DECODE      beq                 -
+  279    0x00000034   DECODE      beq                 -
 
-  560    0x00000034   EXECUTE     beq                 -
+  280    0x00000034   EXECUTE     beq                 -
 
-  561    0x00000038   FETCH       -                   -
+  281    0x00000038   FETCH       -                   -
 
-  562    0x00000038   DECODE      storeb              -
+  282    0x00000038   DECODE      storeb              -
 
-  563    0x00000038   EXECUTE     storeb              -
+  283    0x00000038   EXECUTE     storeb              -
 
-  564    0x00000038   MEMORY      storeb              -
+  284    0x00000038   MEMORY      storeb              -
 
-  565    0x0000003C   FETCH       -                   -
+  285    0x0000003C   FETCH       -                   -
 
-  566    0x0000003C   DECODE      addi                -
+  286    0x0000003C   DECODE      addi                -
 
-  567    0x0000003C   EXECUTE     addi                -
+  287    0x0000003C   EXECUTE     addi                -
 
-  568    0x0000003C   WRITEBACK   addi                R3=0x00003001
+  288    0x0000003C   WRITEBACK   addi                R3=0x00003001
 
-  569    0x00000040   FETCH       -                   -
+  289    0x00000040   FETCH       -                   -
 
-  570    0x00000040   DECODE      jmp                 -
+  290    0x00000040   DECODE      jmp                 -
 
-  571    0x00000040   EXECUTE     jmp                 -
+  291    0x00000040   EXECUTE     jmp                 -
 
-  572    0x00000030   FETCH       -                   -
+  292    0x00000030   FETCH       -                   -
 
-  573    0x00000030   DECODE      loadb               -
+  293    0x00000030   DECODE      loadb               -
 
-  574    0x00000030   EXECUTE     loadb               -
+  294    0x00000030   EXECUTE     loadb               -
 
-  575    0x00000030   MEMORY      loadb               -
+  295    0x00000030   MEMORY      loadb               -
 
-  576    0x00000030   WRITEBACK   loadb               R2=0x00000053
+  296    0x00000030   WRITEBACK   loadb               R2=0x00000053
 
-  577    0x00000034   FETCH       -                   -
+  297    0x00000034   FETCH       -                   -
 
-  578    0x00000034   DECODE      beq                 -
+  298    0x00000034   DECODE      beq                 -
 
-  579    0x00000034   EXECUTE     beq                 -
+  299    0x00000034   EXECUTE     beq                 -
 
-  580    0x00000038   FETCH       -                   -
+  300    0x00000038   FETCH       -                   -
 
-  581    0x00000038   DECODE      storeb              -
+  301    0x00000038   DECODE      storeb              -
 
-  582    0x00000038   EXECUTE     storeb              -
+  302    0x00000038   EXECUTE     storeb              -
 
-  583    0x00000038   MEMORY      storeb              -
+  303    0x00000038   MEMORY      storeb              -
 
-  584    0x0000003C   FETCH       -                   -
+  304    0x0000003C   FETCH       -                   -
 
-  585    0x0000003C   DECODE      addi                -
+  305    0x0000003C   DECODE      addi                -
 
-  586    0x0000003C   EXECUTE     addi                -
+  306    0x0000003C   EXECUTE     addi                -
 
-  587    0x0000003C   WRITEBACK   addi                R3=0x00003002
+  307    0x0000003C   WRITEBACK   addi                R3=0x00003002
 
-  588    0x00000040   FETCH       -                   -
+  308    0x00000040   FETCH       -                   -
 
-  589    0x00000040   DECODE      jmp                 -
+  309    0x00000040   DECODE      jmp                 -
 
-  590    0x00000040   EXECUTE     jmp                 -
+  310    0x00000040   EXECUTE     jmp                 -
 
-  591    0x00000030   FETCH       -                   -
+  311    0x00000030   FETCH       -                   -
 
-  592    0x00000030   DECODE      loadb               -
+  312    0x00000030   DECODE      loadb               -
 
-  593    0x00000030   EXECUTE     loadb               -
+  313    0x00000030   EXECUTE     loadb               -
 
-  594    0x00000030   MEMORY      loadb               -
+  314    0x00000030   MEMORY      loadb               -
 
-  595    0x00000030   WRITEBACK   loadb               R2=0x00000041
+  315    0x00000030   WRITEBACK   loadb               R2=0x00000041
 
-  596    0x00000034   FETCH       -                   -
+  316    0x00000034   FETCH       -                   -
 
-  597    0x00000034   DECODE      beq                 -
+  317    0x00000034   DECODE      beq                 -
 
-  598    0x00000034   EXECUTE     beq                 -
+  318    0x00000034   EXECUTE     beq                 -
 
-  599    0x00000038   FETCH       -                   -
+  319    0x00000038   FETCH       -                   -
 
-  600    0x00000038   DECODE      storeb              -
+  320    0x00000038   DECODE      storeb              -
 
-  601    0x00000038   EXECUTE     storeb              -
+  321    0x00000038   EXECUTE     storeb              -
 
-  602    0x00000038   MEMORY      storeb              -
+  322    0x00000038   MEMORY      storeb              -
 
-  603    0x0000003C   FETCH       -                   -
+  323    0x0000003C   FETCH       -                   -
 
-  604    0x0000003C   DECODE      addi                -
+  324    0x0000003C   DECODE      addi                -
 
-  605    0x0000003C   EXECUTE     addi                -
+  325    0x0000003C   EXECUTE     addi                -
 
-  606    0x0000003C   WRITEBACK   addi                R3=0x00003003
+  326    0x0000003C   WRITEBACK   addi                R3=0x00003003
 
-  607    0x00000040   FETCH       -                   -
+  327    0x00000040   FETCH       -                   -
 
-  608    0x00000040   DECODE      jmp                 -
+  328    0x00000040   DECODE      jmp                 -
 
-  609    0x00000040   EXECUTE     jmp                 -
+  329    0x00000040   EXECUTE     jmp                 -
 
-  610    0x00000030   FETCH       -                   -
+  330    0x00000030   FETCH       -                   -
 
-  611    0x00000030   DECODE      loadb               -
+  331    0x00000030   DECODE      loadb               -
 
-  612    0x00000030   EXECUTE     loadb               -
+  332    0x00000030   EXECUTE     loadb               -
 
-  613    0x00000030   MEMORY      loadb               -
+  333    0x00000030   MEMORY      loadb               -
 
-  614    0x00000030   WRITEBACK   loadb               R2=0x00000034
+  334    0x00000030   WRITEBACK   loadb               R2=0x00000034
 
-  615    0x00000034   FETCH       -                   -
+  335    0x00000034   FETCH       -                   -
 
-  616    0x00000034   DECODE      beq                 -
+  336    0x00000034   DECODE      beq                 -
 
-  617    0x00000034   EXECUTE     beq                 -
+  337    0x00000034   EXECUTE     beq                 -
 
-  618    0x00000038   FETCH       -                   -
+  338    0x00000038   FETCH       -                   -
 
-  619    0x00000038   DECODE      storeb              -
+  339    0x00000038   DECODE      storeb              -
 
-  620    0x00000038   EXECUTE     storeb              -
+  340    0x00000038   EXECUTE     storeb              -
 
-  621    0x00000038   MEMORY      storeb              -
+  341    0x00000038   MEMORY      storeb              -
 
-  622    0x0000003C   FETCH       -                   -
+  342    0x0000003C   FETCH       -                   -
 
-  623    0x0000003C   DECODE      addi                -
+  343    0x0000003C   DECODE      addi                -
 
-  624    0x0000003C   EXECUTE     addi                -
+  344    0x0000003C   EXECUTE     addi                -
 
-  625    0x0000003C   WRITEBACK   addi                R3=0x00003004
+  345    0x0000003C   WRITEBACK   addi                R3=0x00003004
 
-  626    0x00000040   FETCH       -                   -
+  346    0x00000040   FETCH       -                   -
 
-  627    0x00000040   DECODE      jmp                 -
+  347    0x00000040   DECODE      jmp                 -
 
-  628    0x00000040   EXECUTE     jmp                 -
+  348    0x00000040   EXECUTE     jmp                 -
 
-  629    0x00000030   FETCH       -                   -
+  349    0x00000030   FETCH       -                   -
 
-  630    0x00000030   DECODE      loadb               -
+  350    0x00000030   DECODE      loadb               -
 
-  631    0x00000030   EXECUTE     loadb               -
+  351    0x00000030   EXECUTE     loadb               -
 
-  632    0x00000030   MEMORY      loadb               -
+  352    0x00000030   MEMORY      loadb               -
 
-  633    0x00000030   WRITEBACK   loadb               R2=0x00000020
+  353    0x00000030   WRITEBACK   loadb               R2=0x00000020
 
-  634    0x00000034   FETCH       -                   -
+  354    0x00000034   FETCH       -                   -
 
-  635    0x00000034   DECODE      beq                 -
+  355    0x00000034   DECODE      beq                 -
 
-  636    0x00000034   EXECUTE     beq                 -
+  356    0x00000034   EXECUTE     beq                 -
 
-  637    0x00000038   FETCH       -                   -
+  357    0x00000038   FETCH       -                   -
 
-  638    0x00000038   DECODE      storeb              -
+  358    0x00000038   DECODE      storeb              -
 
-  639    0x00000038   EXECUTE     storeb              -
+  359    0x00000038   EXECUTE     storeb              -
 
-  640    0x00000038   MEMORY      storeb              -
+  360    0x00000038   MEMORY      storeb              -
 
-  641    0x0000003C   FETCH       -                   -
+  361    0x0000003C   FETCH       -                   -
 
-  642    0x0000003C   DECODE      addi                -
+  362    0x0000003C   DECODE      addi                -
 
-  643    0x0000003C   EXECUTE     addi                -
+  363    0x0000003C   EXECUTE     addi                -
 
-  644    0x0000003C   WRITEBACK   addi                R3=0x00003005
+  364    0x0000003C   WRITEBACK   addi                R3=0x00003005
 
-  645    0x00000040   FETCH       -                   -
+  365    0x00000040   FETCH       -                   -
 
-  646    0x00000040   DECODE      jmp                 -
+  366    0x00000040   DECODE      jmp                 -
 
-  647    0x00000040   EXECUTE     jmp                 -
+  367    0x00000040   EXECUTE     jmp                 -
 
-  648    0x00000030   FETCH       -                   -
+  368    0x00000030   FETCH       -                   -
 
-  649    0x00000030   DECODE      loadb               -
+  369    0x00000030   DECODE      loadb               -
 
-  650    0x00000030   EXECUTE     loadb               -
+  370    0x00000030   EXECUTE     loadb               -
 
-  651    0x00000030   MEMORY      loadb               -
+  371    0x00000030   MEMORY      loadb               -
 
-  652    0x00000030   WRITEBACK   loadb               R2=0x00000074
+  372    0x00000030   WRITEBACK   loadb               R2=0x00000074
 
-  653    0x00000034   FETCH       -                   -
+  373    0x00000034   FETCH       -                   -
 
-  654    0x00000034   DECODE      beq                 -
+  374    0x00000034   DECODE      beq                 -
 
-  655    0x00000034   EXECUTE     beq                 -
+  375    0x00000034   EXECUTE     beq                 -
 
-  656    0x00000038   FETCH       -                   -
+  376    0x00000038   FETCH       -                   -
 
-  657    0x00000038   DECODE      storeb              -
+  377    0x00000038   DECODE      storeb              -
 
-  658    0x00000038   EXECUTE     storeb              -
+  378    0x00000038   EXECUTE     storeb              -
 
-  659    0x00000038   MEMORY      storeb              -
+  379    0x00000038   MEMORY      storeb              -
 
-  660    0x0000003C   FETCH       -                   -
+  380    0x0000003C   FETCH       -                   -
 
-  661    0x0000003C   DECODE      addi                -
+  381    0x0000003C   DECODE      addi                -
 
-  662    0x0000003C   EXECUTE     addi                -
+  382    0x0000003C   EXECUTE     addi                -
 
-  663    0x0000003C   WRITEBACK   addi                R3=0x00003006
+  383    0x0000003C   WRITEBACK   addi                R3=0x00003006
 
-  664    0x00000040   FETCH       -                   -
+  384    0x00000040   FETCH       -                   -
 
-  665    0x00000040   DECODE      jmp                 -
+  385    0x00000040   DECODE      jmp                 -
 
-  666    0x00000040   EXECUTE     jmp                 -
+  386    0x00000040   EXECUTE     jmp                 -
 
-  667    0x00000030   FETCH       -                   -
+  387    0x00000030   FETCH       -                   -
 
-  668    0x00000030   DECODE      loadb               -
+  388    0x00000030   DECODE      loadb               -
 
-  669    0x00000030   EXECUTE     loadb               -
+  389    0x00000030   EXECUTE     loadb               -
 
-  670    0x00000030   MEMORY      loadb               -
+  390    0x00000030   MEMORY      loadb               -
 
-  671    0x00000030   WRITEBACK   loadb               R2=0x00000065
+  391    0x00000030   WRITEBACK   loadb               R2=0x00000065
 
-  672    0x00000034   FETCH       -                   -
+  392    0x00000034   FETCH       -                   -
 
-  673    0x00000034   DECODE      beq                 -
+  393    0x00000034   DECODE      beq                 -
 
-  674    0x00000034   EXECUTE     beq                 -
+  394    0x00000034   EXECUTE     beq                 -
 
-  675    0x00000038   FETCH       -                   -
+  395    0x00000038   FETCH       -                   -
 
-  676    0x00000038   DECODE      storeb              -
+  396    0x00000038   DECODE      storeb              -
 
-  677    0x00000038   EXECUTE     storeb              -
+  397    0x00000038   EXECUTE     storeb              -
 
-  678    0x00000038   MEMORY      storeb              -
+  398    0x00000038   MEMORY      storeb              -
 
-  679    0x0000003C   FETCH       -                   -
+  399    0x0000003C   FETCH       -                   -
 
-  680    0x0000003C   DECODE      addi                -
+  400    0x0000003C   DECODE      addi                -
 
-  681    0x0000003C   EXECUTE     addi                -
+  401    0x0000003C   EXECUTE     addi                -
 
-  682    0x0000003C   WRITEBACK   addi                R3=0x00003007
+  402    0x0000003C   WRITEBACK   addi                R3=0x00003007
 
-  683    0x00000040   FETCH       -                   -
+  403    0x00000040   FETCH       -                   -
 
-  684    0x00000040   DECODE      jmp                 -
+  404    0x00000040   DECODE      jmp                 -
 
-  685    0x00000040   EXECUTE     jmp                 -
+  405    0x00000040   EXECUTE     jmp                 -
 
-  686    0x00000030   FETCH       -                   -
+  406    0x00000030   FETCH       -                   -
 
-  687    0x00000030   DECODE      loadb               -
+  407    0x00000030   DECODE      loadb               -
 
-  688    0x00000030   EXECUTE     loadb               -
+  408    0x00000030   EXECUTE     loadb               -
 
-  689    0x00000030   MEMORY      loadb               -
+  409    0x00000030   MEMORY      loadb               -
 
-  690    0x00000030   WRITEBACK   loadb               R2=0x00000073
+  410    0x00000030   WRITEBACK   loadb               R2=0x00000073
 
-  691    0x00000034   FETCH       -                   -
+  411    0x00000034   FETCH       -                   -
 
-  692    0x00000034   DECODE      beq                 -
+  412    0x00000034   DECODE      beq                 -
 
-  693    0x00000034   EXECUTE     beq                 -
+  413    0x00000034   EXECUTE     beq                 -
 
-  694    0x00000038   FETCH       -                   -
+  414    0x00000038   FETCH       -                   -
 
-  695    0x00000038   DECODE      storeb              -
+  415    0x00000038   DECODE      storeb              -
 
-  696    0x00000038   EXECUTE     storeb              -
+  416    0x00000038   EXECUTE     storeb              -
 
-  697    0x00000038   MEMORY      storeb              -
+  417    0x00000038   MEMORY      storeb              -
 
-  698    0x0000003C   FETCH       -                   -
+  418    0x0000003C   FETCH       -                   -
 
-  699    0x0000003C   DECODE      addi                -
+  419    0x0000003C   DECODE      addi                -
 
-  700    0x0000003C   EXECUTE     addi                -
+  420    0x0000003C   EXECUTE     addi                -
 
-  701    0x0000003C   WRITEBACK   addi                R3=0x00003008
+  421    0x0000003C   WRITEBACK   addi                R3=0x00003008
 
-  702    0x00000040   FETCH       -                   -
+  422    0x00000040   FETCH       -                   -
 
-  703    0x00000040   DECODE      jmp                 -
+  423    0x00000040   DECODE      jmp                 -
 
-  704    0x00000040   EXECUTE     jmp                 -
+  424    0x00000040   EXECUTE     jmp                 -
 
-  705    0x00000030   FETCH       -                   -
+  425    0x00000030   FETCH       -                   -
 
-  706    0x00000030   DECODE      loadb               -
+  426    0x00000030   DECODE      loadb               -
 
-  707    0x00000030   EXECUTE     loadb               -
+  427    0x00000030   EXECUTE     loadb               -
 
-  708    0x00000030   MEMORY      loadb               -
+  428    0x00000030   MEMORY      loadb               -
 
-  709    0x00000030   WRITEBACK   loadb               R2=0x00000074
+  429    0x00000030   WRITEBACK   loadb               R2=0x00000074
 
-  710    0x00000034   FETCH       -                   -
+  430    0x00000034   FETCH       -                   -
 
-  711    0x00000034   DECODE      beq                 -
+  431    0x00000034   DECODE      beq                 -
 
-  712    0x00000034   EXECUTE     beq                 -
+  432    0x00000034   EXECUTE     beq                 -
 
-  713    0x00000038   FETCH       -                   -
+  433    0x00000038   FETCH       -                   -
 
-  714    0x00000038   DECODE      storeb              -
+  434    0x00000038   DECODE      storeb              -
 
-  715    0x00000038   EXECUTE     storeb              -
+  435    0x00000038   EXECUTE     storeb              -
 
-  716    0x00000038   MEMORY      storeb              -
+  436    0x00000038   MEMORY      storeb              -
 
-  717    0x0000003C   FETCH       -                   -
+  437    0x0000003C   FETCH       -                   -
 
-  718    0x0000003C   DECODE      addi                -
+  438    0x0000003C   DECODE      addi                -
 
-  719    0x0000003C   EXECUTE     addi                -
+  439    0x0000003C   EXECUTE     addi                -
 
-  720    0x0000003C   WRITEBACK   addi                R3=0x00003009
+  440    0x0000003C   WRITEBACK   addi                R3=0x00003009
 
-  721    0x00000040   FETCH       -                   -
+  441    0x00000040   FETCH       -                   -
 
-  722    0x00000040   DECODE      jmp                 -
+  442    0x00000040   DECODE      jmp                 -
 
-  723    0x00000040   EXECUTE     jmp                 -
+  443    0x00000040   EXECUTE     jmp                 -
 
-  724    0x00000030   FETCH       -                   -
+  444    0x00000030   FETCH       -                   -
 
-  725    0x00000030   DECODE      loadb               -
+  445    0x00000030   DECODE      loadb               -
 
-  726    0x00000030   EXECUTE     loadb               -
+  446    0x00000030   EXECUTE     loadb               -
 
-  727    0x00000030   MEMORY      loadb               -
+  447    0x00000030   MEMORY      loadb               -
 
-  728    0x00000030   WRITEBACK   loadb               R2=0x0000000A
+  448    0x00000030   WRITEBACK   loadb               R2=0x0000000A
 
-  729    0x00000034   FETCH       -                   -
+  449    0x00000034   FETCH       -                   -
 
-  730    0x00000034   DECODE      beq                 -
+  450    0x00000034   DECODE      beq                 -
 
-  731    0x00000034   EXECUTE     beq                 -
+  451    0x00000034   EXECUTE     beq                 -
 
-  732    0x00000038   FETCH       -                   -
+  452    0x00000038   FETCH       -                   -
 
-  733    0x00000038   DECODE      storeb              -
+  453    0x00000038   DECODE      storeb              -
 
-  734    0x00000038   EXECUTE     storeb              -
+  454    0x00000038   EXECUTE     storeb              -
 
-  735    0x00000038   MEMORY      storeb              -
+  455    0x00000038   MEMORY      storeb              -
 
-  736    0x0000003C   FETCH       -                   -
+  456    0x0000003C   FETCH       -                   -
 
-  737    0x0000003C   DECODE      addi                -
+  457    0x0000003C   DECODE      addi                -
 
-  738    0x0000003C   EXECUTE     addi                -
+  458    0x0000003C   EXECUTE     addi                -
 
-  739    0x0000003C   WRITEBACK   addi                R3=0x0000300A
+  459    0x0000003C   WRITEBACK   addi                R3=0x0000300A
 
-  740    0x00000040   FETCH       -                   -
+  460    0x00000040   FETCH       -                   -
 
-  741    0x00000040   DECODE      jmp                 -
+  461    0x00000040   DECODE      jmp                 -
 
-  742    0x00000040   EXECUTE     jmp                 -
+  462    0x00000040   EXECUTE     jmp                 -
 
-  743    0x00000030   FETCH       -                   -
+  463    0x00000030   FETCH       -                   -
 
-  744    0x00000030   DECODE      loadb               -
+  464    0x00000030   DECODE      loadb               -
 
-  745    0x00000030   EXECUTE     loadb               -
+  465    0x00000030   EXECUTE     loadb               -
 
-  746    0x00000030   MEMORY      loadb               -
+  466    0x00000030   MEMORY      loadb               -
 
-  747    0x00000030   WRITEBACK   loadb               R2=0x00000000
+  467    0x00000030   WRITEBACK   loadb               R2=0x00000000
 
-  748    0x00000034   FETCH       -                   -
+  468    0x00000034   FETCH       -                   -
 
-  749    0x00000034   DECODE      beq                 -
+  469    0x00000034   DECODE      beq                 -
 
-  750    0x00000034   EXECUTE     beq                 -
+  470    0x00000034   EXECUTE     beq                 -
 
-  751    0x00000044   FETCH       -                   -
+  471    0x00000044   FETCH       -                   -
 
-  752    0x00000044   DECODE      halt                -
+  472    0x00000044   DECODE      halt                -
 
-  753    0x00000044   EXECUTE     halt                -
+  473    0x00000044   EXECUTE     halt                -
 
   -------------------------------------------------------------------
 
-  Trace entries: 455 | Cycles: 753
+  Trace entries: 455 | Cycles: 473
 
   '
 out_registers:
@@ -969,8 +969,8 @@ out_registers:
   R13: '0x00000000'
   R14: '0x00000000'
   R15: '0x00000000'
-out_cycles: 753
+out_cycles: 473
 out_cache:
-  hits: 11
-  misses: 22
-  writebacks: 10
+  hits: 31
+  misses: 2
+  writebacks: 0
