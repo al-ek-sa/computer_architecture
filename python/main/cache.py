@@ -73,8 +73,7 @@ class DataCache:
         if self.hit_latency <= 0 or self.memory_latency <= 0:
             raise ValueError("cache latencies must be positive")
         self.lines = [
-            CacheLine(data=bytearray(self.line_size))
-            for _ in range(self.line_count)
+            CacheLine(data=bytearray(self.line_size)) for _ in range(self.line_count)
         ]
 
     @property
@@ -187,9 +186,9 @@ class DataCache:
         line = self.lines[index]
         self._touch(index)
         if payload is None:
-            result = bytes(line.data[offset:offset + size])
+            result = bytes(line.data[offset : offset + size])
         else:
-            line.data[offset:offset + size] = payload
+            line.data[offset : offset + size] = payload
             line.dirty = True
             result = b""
 
@@ -201,6 +200,7 @@ class DataCache:
     def estimate_latency(self, address: int, size: int) -> int:
         self._check_range(address, size)
         import copy
+
         shadow = copy.deepcopy(self)
         return shadow._access_latency_only(address, size)
 
@@ -252,7 +252,7 @@ class DataCache:
             offset = cursor % self.line_size
             count = min(remaining, self.line_size - offset)
             _, hit, latency = self._access_chunk(
-                cursor, payload[source_offset:source_offset + count], count
+                cursor, payload[source_offset : source_offset + count], count
             )
             all_hits &= hit
             total_latency += latency
