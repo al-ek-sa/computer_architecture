@@ -65,7 +65,9 @@ class DataCache:
         if self.line_size < 4 or self.line_size & (self.line_size - 1):
             raise ValueError("line_size must be a power of two and at least 4")
         if self.line_size > MMIO_END or MMIO_END % self.line_size:
-            raise ValueError("line_size must divide MMIO_END to keep MMIO outside cache")
+            raise ValueError(
+                "line_size must divide MMIO_END to keep MMIO outside cache"
+            )
         if self.line_count <= 0:
             raise ValueError("line_count must be positive")
         if self.hit_latency <= 0 or self.memory_latency <= 0:
