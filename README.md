@@ -49,6 +49,10 @@ asm | risc | harv | hw | trap | mem | cstr | cache | alg2
 
 ![ControlUnit](schema/ControlUnit1_3.png)
 
+### Схема Cache
+
+![ControlUnit](schema/Cache1_1.png)
+
 ## Особенности реализации процесса моделирования
 
 ## 1. Общая характеристика
