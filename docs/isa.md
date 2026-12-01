@@ -203,7 +203,13 @@ DIV при делении на ноль вызывает ошибку испол
 | Lines | 16 |
 | Hit latency | 1 цикл |
 | Miss latency | 10 циклов |
+| Organization | Fully Associative |
+| Replacement | LRU |
+| Write policy | Write-Back |
+| Allocation on write miss | Write-Allocate |
 | MMIO | Обход кеша |
+
+Для кэша используется 16 строк по 16 байт (полезная ёмкость 256 байт). Кэш полностью ассоциативный: адрес не содержит индекс строки, Tag образуется из `addr[31:4]`, смещение внутри строки — из `addr[3:0]`. При промахе применяется LRU; MMIO обходит кэш.
 
 ## 11. Синтаксис ассемблера (EBNF)
 

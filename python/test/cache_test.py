@@ -46,7 +46,7 @@ def test_write_allocate_updates_cached_value_and_flushes_to_memory(
 ) -> None:
     first = cache.write(0x1000, 0xAABBCCDD, 4)
     assert not first.hit
-    assert memory.read(0x1000, 4) == 0x03020100  # write-back: backing memory unchanged
+    assert memory.read(0x1000, 4) == 0x03020100
     second = cache.read(0x1000, 4)
     assert second.hit
     assert second.value == 0xAABBCCDD
@@ -54,12 +54,13 @@ def test_write_allocate_updates_cached_value_and_flushes_to_memory(
     assert memory.read(0x1000, 4) == 0xAABBCCDD
 
 
-def test_conflicting_line_evicts_dirty_line_with_writeback(
+def test_lru_evicts_dirty_least_recently_used_line_with_writeback(
     cache: DataCache, memory: SparseDataMemory
 ) -> None:
     cache.write(0x1000, 0x11223344, 4)
-    # 0x1020 maps to the same direct-mapped index as 0x1000.
+    cache.read(0x1010, 4)
     cache.read(0x1020, 4)
+
     assert cache.stats.writebacks == 1
     assert memory.read(0x1000, 4) == 0x11223344
 
