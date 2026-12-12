@@ -46,11 +46,11 @@ asm | risc | harv | hw | trap | mem | cstr | cache | alg2
 
 ### Схема ControlUnit
 
-![ControlUnit](schema/ControlUnit1_2(old).png)
+![ControlUnit](schema/ControlUnit1_3.png)
 
 ### Схема Cache
 
-![Cache](schema/Cache1_1.png)
+![Cache](schema/cache1_2.png)
 
 ## Особенности реализации процесса моделирования
 
