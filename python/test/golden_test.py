@@ -7,8 +7,8 @@ from pathlib import Path
 from typing import Any
 
 if __package__:
-    from . import linker, translator
-    from .cpu import CPU
+    from main import linker, translator
+    from main.cpu import CPU
 else:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from main import linker, translator
