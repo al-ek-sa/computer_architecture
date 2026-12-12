@@ -1,4 +1,14 @@
-source_file: ../test/memory_mapped_io.s
+source: |
+  .text
+  .global _start
+
+  _start:
+      loadb r2, 0(zero)
+      beq r2, zero, done
+      storeb r2, 4(zero)
+  done:
+      halt
+
 max_cycles: 1000
 in_input_schedule:
 - cycle: 20

@@ -209,23 +209,41 @@ def run_test(
         raise GoldenTestError(f"invalid YAML: {exc}") from exc
     if not isinstance(doc, dict):
         raise GoldenTestError("golden YAML root must be a mapping")
-    source_names = doc.get("source_files")
-    if source_names is None:
-        source_name = doc.get("source_file", f"../test/{path.stem}.s")
-        source_names = [source_name]
-    if not isinstance(source_names, list) or not source_names:
-        raise GoldenTestError("source_files must be a non-empty list of relative paths")
-    modules = []
-    for source_name in source_names:
-        if not isinstance(source_name, str) or not source_name.strip():
-            raise GoldenTestError("each source file must be a non-empty relative path")
-        source_path = (path.parent / source_name).resolve()
-        if not source_path.is_file():
-            raise GoldenTestError(f"assembly source not found: {source_path}")
-        source = source_path.read_text(encoding="utf-8")
-        if not source.strip():
-            raise GoldenTestError(f"assembly source is empty: {source_path}")
-        modules.append(translator.translate(source, name=source_path.name))
+    inline_source = doc.get("source")
+    if inline_source is not None:
+        if not isinstance(inline_source, str) or not inline_source.strip():
+            raise GoldenTestError("source must be a non-empty assembly string")
+        module_name = doc.get("name", path.stem)
+        modules = [translator.translate(inline_source, name=str(module_name))]
+    else:
+        source_names = doc.get("source_files")
+        if source_names is None:
+            source_name = doc.get("source_file", f"../test/{path.stem}.s")
+            source_names = [source_name]
+
+        if not isinstance(source_names, list) or not source_names:
+            raise GoldenTestError(
+                "source_files must be a non-empty list of relative paths"
+            )
+
+        modules = []
+        for source_name in source_names:
+            if not isinstance(source_name, str) or not source_name.strip():
+                raise GoldenTestError(
+                    "each source file must be a non-empty relative path"
+                )
+
+            source_path = (path.parent / source_name).resolve()
+            if not source_path.is_file():
+                raise GoldenTestError(f"assembly source not found: {source_path}")
+
+            source_text = source_path.read_text(encoding="utf-8")
+            if not source_text.strip():
+                raise GoldenTestError(f"assembly source is empty: {source_path}")
+
+            modules.append(
+                translator.translate(source_text, name=source_path.name)
+            )
 
     program = linker.link(modules)
     binary = linker.to_binary(program)

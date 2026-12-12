@@ -1,4 +1,21 @@
-source_file: ../test/hello.s
+source: |
+  .text
+  .global _start
+
+  _start:
+      movi r1, 4096
+  print_loop:
+      loadb r2, 0(r1)
+      beq r2, zero, finish
+      storeb r2, 4(zero)
+      addi r1, r1, 1
+      jmp print_loop
+  finish:
+      halt
+  .rodata
+  hello:
+      .byte 104, 101, 108, 108, 111, 32, 119, 111, 114, 108, 100, 10, 0
+
 max_cycles: 1000
 out_binary_hex: 43 53 41 34 02 00 03 00 01 00 00 00 00 00 00 00 0c 00 00 00 01 00 00 00 0c 00 00 00 1c
   00 00 00 02 00 00 00 00 10 00 00 0d 00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 00 10 40 44 00 00 84
