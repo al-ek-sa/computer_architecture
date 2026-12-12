@@ -6,13 +6,14 @@ import sys
 from pathlib import Path
 from typing import Any
 
-if __package__:
-    from main import linker, translator
-    from main.cpu import CPU
-else:
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    from main import linker, translator
-    from main.cpu import CPU
+import pytest
+
+PYTHON_ROOT = Path(__file__).resolve().parents[1]
+if str(PYTHON_ROOT) not in sys.path:
+    sys.path.insert(0, str(PYTHON_ROOT))
+
+from main import linker, translator
+from main.cpu import CPU
 
 try:
     import yaml
@@ -454,6 +455,23 @@ def main(argv: list[str] | None = None) -> int:
         f"\n{passed}/{len(files)} golden tests {'updated' if args.update else 'passed'}"
     )
     return 1 if failed else 0
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+GOLDEN_DIR = PROJECT_ROOT / "golden" / "yaml"
+GOLDEN_FILES = sorted(
+    (*GOLDEN_DIR.glob("*.yaml"), *GOLDEN_DIR.glob("*.yml"))
+)
+
+
+@pytest.mark.parametrize(
+    "golden_file",
+    GOLDEN_FILES,
+    ids=lambda path: path.stem,
+)
+def test_golden_yaml(golden_file: Path) -> None:
+    failures = run_test(golden_file)
+    assert not failures, "\n".join(failures)
 
 
 if __name__ == "__main__":
