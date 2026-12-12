@@ -210,11 +210,30 @@ def run_test(
     if not isinstance(doc, dict):
         raise GoldenTestError("golden YAML root must be a mapping")
     inline_source = doc.get("source")
-    if inline_source is not None:
+    inline_sources = doc.get("sources")
+
+    if inline_source is not None and inline_sources is not None:
+        raise GoldenTestError("use either 'source' or 'sources', not both")
+
+    if inline_sources is not None:
+        if not isinstance(inline_sources, list) or not inline_sources:
+            raise GoldenTestError("'sources' must be a non-empty list of assembly strings")
+
+        modules = []
+        for index, source_text in enumerate(inline_sources, start=1):
+            if not isinstance(source_text, str) or not source_text.strip():
+                raise GoldenTestError(
+                    f"'sources' item #{index} must be a non-empty assembly string"
+                )
+            module_name = f"{path.stem}_{index}"
+            modules.append(translator.translate(source_text, name=module_name))
+
+    elif inline_source is not None:
         if not isinstance(inline_source, str) or not inline_source.strip():
             raise GoldenTestError("source must be a non-empty assembly string")
         module_name = doc.get("name", path.stem)
         modules = [translator.translate(inline_source, name=str(module_name))]
+
     else:
         source_names = doc.get("source_files")
         if source_names is None:
