@@ -263,9 +263,7 @@ def run_test(
             if not source_text.strip():
                 raise GoldenTestError(f"assembly source is empty: {source_path}")
 
-            modules.append(
-                translator.translate(source_text, name=source_path.name)
-            )
+            modules.append(translator.translate(source_text, name=source_path.name))
 
     program = linker.link(modules)
     binary = linker.to_binary(program)
@@ -461,9 +459,7 @@ def main(argv: list[str] | None = None) -> int:
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 GOLDEN_DIR = PROJECT_ROOT / "golden" / "yaml"
-GOLDEN_FILES = sorted(
-    (*GOLDEN_DIR.glob("*.yaml"), *GOLDEN_DIR.glob("*.yml"))
-)
+GOLDEN_FILES = sorted((*GOLDEN_DIR.glob("*.yaml"), *GOLDEN_DIR.glob("*.yml")))
 
 
 @pytest.mark.parametrize(

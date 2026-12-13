@@ -11,9 +11,7 @@ from .cpu import CPU, CPUError
 def _parse_input_event(value: str) -> tuple[int, bytes]:
     cycle_text, separator, payload = value.partition(":")
     if not separator:
-        raise argparse.ArgumentTypeError(
-            "input event must have the form CYCLE:TEXT"
-        )
+        raise argparse.ArgumentTypeError("input event must have the form CYCLE:TEXT")
     try:
         cycle = int(cycle_text, 0)
     except ValueError:
@@ -80,13 +78,15 @@ def _render_trace(cpu: CPU) -> str:
 
     for entry in cpu.trace:
         current = entry.registers
-        changes = [] if previous is None else [
-            f"R{i}=0x{value:08X}"
-            for i, (old, value) in enumerate(
-                zip(previous, current, strict=True)
-            )
-            if old != value
-        ]
+        changes = (
+            []
+            if previous is None
+            else [
+                f"R{i}=0x{value:08X}"
+                for i, (old, value) in enumerate(zip(previous, current, strict=True))
+                if old != value
+            ]
+        )
         lines.append(
             f"{entry.cycle:>7}  0x{entry.instruction_pc:08X}  "
             f"{entry.stage:<10}  {entry.instruction or '-':<24}  "
@@ -104,9 +104,7 @@ def _assemble_sources(sources: list[Path]) -> bytes:
         source_text = source.read_text(encoding="utf-8")
         if not source_text.strip():
             raise ValueError(f"assembly source is empty: {source}")
-        modules.append(
-            translator.translate(source_text, name=source.name)
-        )
+        modules.append(translator.translate(source_text, name=source.name))
 
     program = linker.link(modules)
     return linker.to_binary(program)
