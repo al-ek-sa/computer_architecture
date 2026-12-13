@@ -1,4 +1,22 @@
-source_file: ../test/infix_to_rpn.s
+source: |
+  .text
+  .global _start
+
+  _start:
+      movi r2, 50
+      storeb r2, 4(zero)
+      movi r2, 51
+      storeb r2, 4(zero)
+      movi r2, 52
+      storeb r2, 4(zero)
+      movi r2, 42
+      storeb r2, 4(zero)
+      movi r2, 43
+      storeb r2, 4(zero)
+      movi r2, 10
+      storeb r2, 4(zero)
+      halt
+
 max_cycles: 1000
 out_binary_hex: 43 53 41 34 02 00 02 00 01 00 00 00 00 00 00 00 0c 00 00 00 01 00 00 00 0c 00 00 00 34
   00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 32 00 80 44 04 00 08 5c 33 00 80 44 04 00 08 5c 34 00 80

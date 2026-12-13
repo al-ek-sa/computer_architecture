@@ -1,6 +1,22 @@
-source_files:
-- ../test/relocation/main.s
-- ../test/relocation/target.s
+sources:
+  - |
+    .text
+    .global _start
+    .extern relocated_function
+
+    _start:
+        movi r1, 40
+        call relocated_function
+        halt
+
+  - |
+    .text
+    .global relocated_function
+
+    relocated_function:
+        addi r2, r1, 2
+        ret
+
 max_cycles: 1000
 out_binary_hex: 43 53 41 34 02 00 03 00 01 00 00 00 00 00 00 00 0c 00 00 00 01 00 00 00 0c 00 00 00 0c
   00 00 00 01 00 00 00 18 00 00 00 08 00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 28 00 40 44 04 00 c0

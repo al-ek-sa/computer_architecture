@@ -6,13 +6,14 @@ import sys
 from pathlib import Path
 from typing import Any
 
-if __package__:
-    from . import linker, translator
-    from .cpu import CPU
-else:
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    from main import linker, translator
-    from main.cpu import CPU
+import pytest
+
+PYTHON_ROOT = Path(__file__).resolve().parents[1]
+if str(PYTHON_ROOT) not in sys.path:
+    sys.path.insert(0, str(PYTHON_ROOT))
+
+from main import linker, translator  # noqa: E402
+from main.cpu import CPU  # noqa: E402
 
 try:
     import yaml
@@ -209,23 +210,60 @@ def run_test(
         raise GoldenTestError(f"invalid YAML: {exc}") from exc
     if not isinstance(doc, dict):
         raise GoldenTestError("golden YAML root must be a mapping")
-    source_names = doc.get("source_files")
-    if source_names is None:
-        source_name = doc.get("source_file", f"../test/{path.stem}.s")
-        source_names = [source_name]
-    if not isinstance(source_names, list) or not source_names:
-        raise GoldenTestError("source_files must be a non-empty list of relative paths")
-    modules = []
-    for source_name in source_names:
-        if not isinstance(source_name, str) or not source_name.strip():
-            raise GoldenTestError("each source file must be a non-empty relative path")
-        source_path = (path.parent / source_name).resolve()
-        if not source_path.is_file():
-            raise GoldenTestError(f"assembly source not found: {source_path}")
-        source = source_path.read_text(encoding="utf-8")
-        if not source.strip():
-            raise GoldenTestError(f"assembly source is empty: {source_path}")
-        modules.append(translator.translate(source, name=source_path.name))
+    inline_source = doc.get("source")
+    inline_sources = doc.get("sources")
+
+    if inline_source is not None and inline_sources is not None:
+        raise GoldenTestError("use either 'source' or 'sources', not both")
+
+    if inline_sources is not None:
+        if not isinstance(inline_sources, list) or not inline_sources:
+            raise GoldenTestError(
+                "'sources' must be a non-empty list of assembly strings"
+            )
+
+        modules = []
+        for index, source_text in enumerate(inline_sources, start=1):
+            if not isinstance(source_text, str) or not source_text.strip():
+                raise GoldenTestError(
+                    f"'sources' item #{index} must be a non-empty assembly string"
+                )
+            module_name = f"{path.stem}_{index}"
+            modules.append(translator.translate(source_text, name=module_name))
+
+    elif inline_source is not None:
+        if not isinstance(inline_source, str) or not inline_source.strip():
+            raise GoldenTestError("source must be a non-empty assembly string")
+        module_name = doc.get("name", path.stem)
+        modules = [translator.translate(inline_source, name=str(module_name))]
+
+    else:
+        source_names = doc.get("source_files")
+        if source_names is None:
+            source_name = doc.get("source_file", f"../test/{path.stem}.s")
+            source_names = [source_name]
+
+        if not isinstance(source_names, list) or not source_names:
+            raise GoldenTestError(
+                "source_files must be a non-empty list of relative paths"
+            )
+
+        modules = []
+        for source_name in source_names:
+            if not isinstance(source_name, str) or not source_name.strip():
+                raise GoldenTestError(
+                    "each source file must be a non-empty relative path"
+                )
+
+            source_path = (path.parent / source_name).resolve()
+            if not source_path.is_file():
+                raise GoldenTestError(f"assembly source not found: {source_path}")
+
+            source_text = source_path.read_text(encoding="utf-8")
+            if not source_text.strip():
+                raise GoldenTestError(f"assembly source is empty: {source_path}")
+
+            modules.append(translator.translate(source_text, name=source_path.name))
 
     program = linker.link(modules)
     binary = linker.to_binary(program)
@@ -417,6 +455,21 @@ def main(argv: list[str] | None = None) -> int:
         f"\n{passed}/{len(files)} golden tests {'updated' if args.update else 'passed'}"
     )
     return 1 if failed else 0
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+GOLDEN_DIR = PROJECT_ROOT / "golden" / "yaml"
+GOLDEN_FILES = sorted((*GOLDEN_DIR.glob("*.yaml"), *GOLDEN_DIR.glob("*.yml")))
+
+
+@pytest.mark.parametrize(
+    "golden_file",
+    GOLDEN_FILES,
+    ids=lambda path: path.stem,
+)
+def test_golden_yaml(golden_file: Path) -> None:
+    failures = run_test(golden_file)
+    assert not failures, "\n".join(failures)
 
 
 if __name__ == "__main__":
