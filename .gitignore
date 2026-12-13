@@ -21,5 +21,3 @@ htmlcov/
 dist/
 build/
 *.egg-info/arc_comp.zip
-
-**/__init__.py
