@@ -12,8 +12,8 @@ PYTHON_ROOT = Path(__file__).resolve().parents[1]
 if str(PYTHON_ROOT) not in sys.path:
     sys.path.insert(0, str(PYTHON_ROOT))
 
-from main import linker, translator
-from main.cpu import CPU
+from main import linker, translator  # noqa: E402
+from main.cpu import CPU  # noqa: E402
 
 try:
     import yaml
@@ -218,7 +218,9 @@ def run_test(
 
     if inline_sources is not None:
         if not isinstance(inline_sources, list) or not inline_sources:
-            raise GoldenTestError("'sources' must be a non-empty list of assembly strings")
+            raise GoldenTestError(
+                "'sources' must be a non-empty list of assembly strings"
+            )
 
         modules = []
         for index, source_text in enumerate(inline_sources, start=1):
